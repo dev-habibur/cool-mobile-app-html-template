@@ -1,0 +1,1 @@
+# cool-mobile-app-html-template
